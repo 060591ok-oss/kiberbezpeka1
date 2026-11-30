@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>КІБЕРЩИТ — цифрова грамотність та кібербезпека</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <span class="logo">🎓</span>
+  <div><h1>Цифрова грамотність та кібербезпека</h1><p>Настільна навчальна гра з медіаграмотності (9–11 класи)</p></div>
+  <span class="logo">🛡️</span>
+</header>
+
+<section id="setup" class="box setup">
+  <h2>КІБЕРЩИТ: місія цифрового агента</h2>
+  <p>Пройдіть п’ять секторів цифрового міста, виконуйте завдання, відновіть усі модулі щита та пройдіть фінальну місію.</p>
+  <label>Кількість гравців чи команд
+    <select id="np"><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+  </label>
+  <label>Клас (визначає кількість підказок на старті)
+    <select id="grade"><option value="3">9 клас — 3 підказки</option><option value="2" selected>10 клас — 2 підказки</option><option value="1">11 клас — 1 підказка</option></select>
+  </label>
+  <div id="names"></div>
+  <button id="start" class="big">Розпочати місію</button>
+</section>
+
+<main id="game" hidden>
+  <aside class="box">
+    <h2>Гравці</h2><div id="players"></div>
+    <h2>Легенда</h2>
+    <ul class="leg">
+      <li>🟢🟡🔴 завдання I, II, III рівня (+1, +2, +3)</li>
+      <li>⚡ кіберподія</li><li>🎁 бонус +2</li><li>💡 жетон підказки</li>
+      <li>🛡️ контрольна точка: модуль щита</li><li>🏁 фінальна місія</li>
+    </ul>
+  </aside>
+  <section><div id="board"></div></section>
+  <aside class="box">
+    <h2 id="turn"></h2>
+    <div id="die">⚀</div>
+    <button id="roll" class="big">🎲 Кинути кубик</button>
+    <div id="log"></div>
+    <button id="end" class="ghost">Завершити гру</button>
+  </aside>
+</main>
+
+<div id="modal" hidden></div>
+<section id="result" hidden></section>
+
+<script src="cards.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
